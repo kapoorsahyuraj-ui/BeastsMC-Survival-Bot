@@ -27,10 +27,10 @@
       "sneak": true
     },
     "chat-messages": {
-      "enabled": true,
+      "enabled": false,
       "repeat": false,
       "repeat-delay": 120,
-      "messages": [/server survival]
+      "messages": []
     },
     "chat-log": true,
     "auto-reconnect": true,
